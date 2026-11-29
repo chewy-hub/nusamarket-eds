@@ -34,6 +34,8 @@ services:
       - ./dashboard:/app/dashboard
       - ./data_generator:/app/data_generator
       - ./data:/app/data
+      - ./etl:/app/etl
+      - ./sql:/app/sql
     depends_on:
       postgres:
         condition: service_healthy

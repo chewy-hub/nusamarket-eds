@@ -167,7 +167,7 @@ def make_orders(sellers, customers):
         estimated = ship_deadline + timedelta(days=transit)
         p_courier = 0.05 + CITIES[customer["city"]][1]
         if rng.random() < p_courier:
-            arrival = estimated + timedelta(days=rng.randint(1, 6))
+                        arrival = max(estimated, shipped) + timedelta(days=rng.randint(1, 6))
         else:
             arrival = shipped + timedelta(days=rng.randint(1, transit))
 
@@ -309,6 +309,7 @@ def main():
     log = make_dirty(sellers, customers, orders, reviews)
 
     RAW_DIR.mkdir(parents=True, exist_ok=True)
+    (RAW_DIR / "reviews_live.json").unlink(missing_ok=True)  # reset data simulator
     write_csv(RAW_DIR / "sellers.csv", sellers)
     with open(RAW_DIR / "reviews.json", "w", encoding="utf-8", newline="\n") as f:
         json.dump(reviews, f, ensure_ascii=False, indent=1)
