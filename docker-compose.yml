@@ -32,6 +32,8 @@ services:
       DB_PASSWORD: ${DB_PASSWORD}
     volumes:
       - ./dashboard:/app/dashboard
+      - ./data_generator:/app/data_generator
+      - ./data:/app/data
     depends_on:
       postgres:
         condition: service_healthy
