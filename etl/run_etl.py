@@ -11,6 +11,7 @@ from pathlib import Path
 from sqlalchemy import text
 
 from db import get_engine
+from access import apply_access
 from extract import extract
 from quality import quality_report
 from transform import transform
@@ -59,7 +60,8 @@ def main():
     engine = get_engine()
     with engine.begin() as conn:
         conn.exec_driver_sql(SCHEMA_SQL.read_text(encoding="utf-8"))
-
+    apply_access(engine)
+    
     report = run_once(engine)
     print("\nLaporan data quality (% lolos):")
     print(report.pivot(index=["dimension", "rule"], columns="stage", values="pass_pct")
