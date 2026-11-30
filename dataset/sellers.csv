@@ -1,0 +1,155 @@
+seller_id,seller_name,city,province,main_category,tier,join_date
+SLR0001,Uyainah Shop 1,Kota Surabaya,Jawa Timur,Elektronik,Power,2021-02-16
+SLR0002,Kusumo Store 2,Medan,Sumatera Utara,Fashion,Regular,2023-08-14
+SLR0003,Dongoran Official 3,Surabaya,Jawa Timur,Kecantikan,,2021-08-14
+SLR0004,Saefullah Shop 4,Bandung,Jawa Barat,Kecantikan,Regular,2024-01-19
+SLR0005,Prasasta Mart 5,Bandung,Jawa Barat,Fashion,,2022-12-29
+SLR0006,Prasetyo Official 6,Surabaya,Jawa Timur,Fashion,Official,19-10-2022
+SLR0007,Mandala Jaya 7,Jakarta Selatan,DKI Jakarta,Makanan,Regular,2024-07-13
+SLR0008,Jailani Store 8,Jakarta Selatan,DKI Jakarta,Elektronik,Power,16/10/2022
+SLR0009,Wastuti Jaya 9,bandung ,Jawa Barat,Rumah Tangga,Regular,05-06-2023
+SLR0010,Palastri Shop 10,Denpasar,Bali,Makanan,,2024-01-03
+SLR0011,Irawan Official 11,Yogyakarta,DI Yogyakarta,Elektronik,Regular,2024-08-10
+SLR0012,Rahayu Jaya 12,Bandung,Jawa Barat,Fashion,Regular,2021-09-28
+SLR0013,Anggraini Mart 13,Balikpapan,Kalimantan Timur,Kecantikan,Regular,2024-02-21
+SLR0014,Firmansyah Official 14,Bandung,Jawa Barat,Kecantikan,Power,2022-09-07
+SLR0015,Dabukke Mart 15,Semarang,Jawa Tengah,Fashion,Power,2024/04/22
+SLR0016,Iswahyudi Official 16,Jakarta Selatan,DKI Jakarta,Fashion,Regular,2021-07-31
+SLR0017,Pratama Store 17,Jayapura,Papua,Fashion,Regular,2021-11-29
+SLR0018,Pradipta Jaya 18,Medan,Sumatera Utara,Kecantikan,Regular,2024-11-26
+SLR0019,Mayasari Official 19,Makassar,Sulawesi Selatan,Elektronik,Regular,2024-04-29
+SLR0020,Suartini Official 20,Balikpapan,Kalimantan Timur,Elektronik,Regular,2024-01-07
+SLR0021,Dongoran Store 21,Surabaya,Jawa Timur,Makanan,Regular,24/10/2024
+SLR0022,Purwanti Jaya 22,Jakarta Selatan,DKI Jakarta,Elektronik,Regular,2021-09-28
+SLR0023,Napitupulu Store 23,Makassar,Sulawesi Selatan,Makanan,Power,2024-03-15
+SLR0024,Yulianti Official 24,Denpasar,Bali,Makanan,Regular,2023-09-26
+SLR0025,Palastri Jaya 25,Makassar,Sulawesi Selatan,Kecantikan,Official,2021-04-12
+SLR0026,Andriani Shop 26,Semarang,Jawa Tengah,Elektronik,Regular,20-10-2024
+SLR0027,Prasetya Store 27,Surabaya,Jawa Timur,Fashion,Regular,2024-09-29
+SLR0028,Hassanah Mart 28,Palembang,Sumatera Selatan,Elektronik,Regular,20/09/2021
+SLR0029,Rahmawati Mart 29,Surabaya,Jawa Timur,Elektronik,Regular,2021-03-24
+SLR0030,Setiawan Store 30,Yogyakarta,DI Yogyakarta,Fashion,Regular,2023-01-08
+SLR0031,Ardianto Official 31,Medan,Sumatera Utara,Kecantikan,Regular,2023-11-23
+SLR0032,Manullang Mart 32,Bandung,Jawa Barat,Makanan,Regular,2021-04-07
+SLR0033,Anggraini Shop 33,Jayapura,Papua,Elektronik,,2022-03-23
+SLR0034,Siregar Mart 34,BANDUNG,Jawa Barat,Fashion,Official,08-06-2023
+SLR0035,Setiawan Official 35,MAKASSAR,Sulawesi Selatan,Kecantikan,Regular,2023-04-05
+SLR0036,Mangunsong Store 36,bandung ,Jawa Barat,Rumah Tangga,Regular,2021/08/24
+SLR0037,Pratama Store 37,Yogyakarta,DI Yogyakarta,Makanan,Regular,18-11-2023
+SLR0038,Sirait Mart 38,Jakarta Selatan,DKI Jakarta,Fashion,Official,2021-09-23
+SLR0039,Jailani Mart 39,Bandung,Jawa Barat,Makanan,Regular,2023-02-24
+SLR0040,Iswahyudi Shop 40,Makassar,Sulawesi Selatan,Rumah Tangga,Regular,26-02-2021
+SLR0041,Wibowo Store 41,Surabaya,Jawa Timur,Fashion,Regular,2021-10-06
+SLR0042,Kuswoyo Jaya 42,Jayapura,Papua,Elektronik,Official,2024-07-15
+SLR0043,Tamba Official 43,Balikpapan,Kalimantan Timur,Rumah Tangga,Regular,2021-04-03
+SLR0044,Situmorang Store 44,SBY,Jawa Timur,Elektronik,Regular,2024-04-27
+SLR0045,Suartini Shop 45,Medan,Sumatera Utara,Rumah Tangga,Regular,2021/05/14
+SLR0046,Saptono Store 46,Palembang,Sumatera Selatan,Fashion,Regular,2023-05-16
+SLR0047,Gunawan Jaya 47,Jakarta Selatan,DKI Jakarta,Elektronik,Power,2021-10-30
+SLR0048,Haryanti Shop 48,Denpasar,Bali,Makanan,Regular,2022-11-07
+SLR0049,Nasyiah Jaya 49,Surabaya,Jawa Timur,Rumah Tangga,Power,2024-09-12
+SLR0050,Maheswara Store 50,Balikpapan,Kalimantan Timur,Rumah Tangga,Power,2022-08-23
+SLR0051,Waluyo Shop 51,Makassar,Sulawesi Selatan,Elektronik,Official,2023-12-06
+SLR0052,Hutapea Jaya 52,Balikpapan,Kalimantan Timur,Kecantikan,Power,2023/07/13
+SLR0053,Puspasari Store 53,Bandung,Jawa Barat,Kecantikan,Regular,05-05-2022
+SLR0054,Sihombing Shop 54,Semarang,Jawa Tengah,Fashion,Regular,2022-09-08
+SLR0055,Utami Jaya 55,Bandung,Jawa Barat,Rumah Tangga,Regular,2022-09-06
+SLR0056,Safitri Store 56,Denpasar,Bali,Fashion,Power,17/06/2023
+SLR0057,Tarihoran Store 57,Jakarta Selatan,DKI Jakarta,Makanan,Regular,2023-03-01
+SLR0058,Permata Official 58,Yogyakarta,DI Yogyakarta,Elektronik,,2020-12-12
+SLR0059,Nababan Shop 59,Yogyakarta,DI Yogyakarta,Rumah Tangga,Regular,2021-03-13
+SLR0060,Hidayat Store 60,Makassar,Sulawesi Selatan,Rumah Tangga,Regular,2021-03-08
+SLR0061,Gunawan Shop 61,Semarang,Jawa Tengah,Elektronik,Regular,2022-10-18
+SLR0062,Wijayanti Jaya 62,Denpasar,Bali,Kecantikan,Regular,2024-12-02
+SLR0063,Pradana Official 63,BANDUNG,Jawa Barat,Rumah Tangga,Regular,2022-06-11
+SLR0064,Siregar Shop 64,Denpasar,Bali,Fashion,Regular,2021-03-14
+SLR0065,Hutapea Shop 65,Surabaya,Jawa Timur,Rumah Tangga,Regular,2023-10-22
+SLR0066,Pradipta Official 66,Jakarta Selatan,DKI Jakarta,Fashion,Regular,2021-05-23
+SLR0067,Januar Mart 67,Surabaya,Jawa Timur,Elektronik,Regular,2021-01-24
+SLR0068,Wibowo Store 68,Jaksel,DKI Jakarta,Kecantikan,Regular,07-01-2021
+SLR0069,Setiawan Store 69,Surabaya,Jawa Timur,Kecantikan,Regular,26-04-2022
+SLR0070,Hasanah Mart 70,Denpasar,Bali,Makanan,Power,03/02/2022
+SLR0071,Usada Shop 71,Semarang,Jawa Tengah,Kecantikan,Regular,15/07/2023
+SLR0072,Utama Mart 72,Palembang,Sumatera Selatan,Elektronik,Regular,2024-06-27
+SLR0073,Marpaung Official 73,Medan,Sumatera Utara,Fashion,Regular,2023-08-17
+SLR0074,Uwais Mart 74,Semarang,Jawa Tengah,Kecantikan,Regular,2022-04-23
+SLR0075,Thamrin Official 75,Semarang,Jawa Tengah,Fashion,Power,2021-09-10
+SLR0076,Pranowo Mart 76,Semarang,Jawa Tengah,Kecantikan,Regular,2021-11-10
+SLR0077,Winarsih Jaya 77,Medan,Sumatera Utara,Kecantikan,Regular,2022-09-28
+SLR0078,Santoso Shop 78,Bandung,Jawa Barat,Kecantikan,Power,2021-06-07
+SLR0079,Zulaika Store 79,Surabaya,Jawa Timur,Fashion,Regular,2024-02-29
+SLR0080,Yuliarti Jaya 80,Palembang,Sumatera Selatan,Elektronik,Regular,11/01/2023
+SLR0081,Hidayanto Mart 81,Medan,Sumatera Utara,Rumah Tangga,Power,2022/04/14
+SLR0082,Sudiati Jaya 82,Jakarta Selatan,DKI Jakarta,Elektronik,Regular,2021-04-08
+SLR0083,Usada Store 83,Jakarta Selatan,DKI Jakarta,Makanan,Regular,2024-03-19
+SLR0084,Narpati Mart 84,YOGYAKARTA,DI Yogyakarta,Rumah Tangga,Power,2023-12-25
+SLR0085,Nasyidah Shop 85,Surabaya,Jawa Timur,Rumah Tangga,Regular,2024-10-11
+SLR0086,Prasasta Mart 86,Makassar,Sulawesi Selatan,Kecantikan,Official,2023-10-23
+SLR0087,Marpaung Store 87,Jakarta Selatan,DKI Jakarta,Rumah Tangga,Power,22-07-2021
+SLR0088,Hariyah Store 88,Medan,Sumatera Utara,Rumah Tangga,Regular,19/03/2021
+SLR0089,Wibowo Mart 89,Smg,Jawa Tengah,Kecantikan,Regular,2022-11-22
+SLR0090,Saputra Mart 90,surabaya,Jawa Timur,Elektronik,Power,2021-04-10
+SLR0091,Uyainah Mart 91,Bandung,Jawa Barat,Kecantikan,Regular,2021-08-07
+SLR0092,Puspita Store 92,Bandung,Jawa Barat,Rumah Tangga,Power,2023-07-22
+SLR0093,Prasetya Jaya 93,Medan,Sumatera Utara,Fashion,Regular,2023-02-06
+SLR0094,Simbolon Jaya 94,Jakarta  Selatan,DKI Jakarta,Rumah Tangga,Power,27/12/2020
+SLR0095,Hakim Shop 95,Balik Papan,Kalimantan Timur,Fashion,Regular,2022-08-23
+SLR0096,Pradana Mart 96,Yogyakarta,DI Yogyakarta,Kecantikan,Power,26/05/2024
+SLR0097,Firmansyah Official 97,Bandung,Jawa Barat,Rumah Tangga,Regular,2021-12-11
+SLR0098,Sihotang Jaya 98,Semarang,Jawa Tengah,Kecantikan,Regular,2023-07-07
+SLR0099,Wacana Official 99,Bandung,Jawa Barat,Elektronik,Regular,2022-03-17
+SLR0100,Santoso Official 100,Bandung,Jawa Barat,Rumah Tangga,Official,2023-11-01
+SLR0101,Haryanto Official 101,Bandung,Jawa Barat,Elektronik,Regular,13/08/2024
+SLR0102,Prabowo Mart 102,Surabaya,Jawa Timur,Fashion,Power,14/09/2021
+SLR0103,Purnawati Store 103,Bandung,Jawa Barat,Rumah Tangga,Official,2022-03-30
+SLR0104,Sihotang Official 104,Jakarta Selatan,DKI Jakarta,Fashion,Regular,2021-10-07
+SLR0105,Prabowo Official 105,Makassar,Sulawesi Selatan,Kecantikan,Regular,2021-06-15
+SLR0106,Yolanda Mart 106,Bandung,Jawa Barat,Rumah Tangga,Power,2022-07-08
+SLR0107,Mandasari Store 107,Bandung,Jawa Barat,Elektronik,Regular,2023-06-10
+SLR0108,Widodo Store 108,Denpasar,Bali,Elektronik,Regular,2022-05-25
+SLR0109,Yuniar Jaya 109,Denpasar,Bali,Rumah Tangga,Power,2022-05-18
+SLR0110,Haryanti Official 110,Jaksel,DKI Jakarta,Elektronik,Regular,13-11-2021
+SLR0111,Megantara Shop 111,Bandung,Jawa Barat,Fashion,Regular,2023/03/14
+SLR0112,Saptono Mart 112,Surabaya,Jawa Timur,Fashion,Regular,2023-03-21
+SLR0113,Mandala Mart 113,Denpasar,Bali,Kecantikan,Regular,2024-09-12
+SLR0114,Prayoga Store 114,Balikpapan,Kalimantan Timur,Fashion,Regular,2021/02/21
+SLR0115,Purwanti Jaya 115,Palembang,Sumatera Selatan,Makanan,Regular,10-12-2023
+SLR0116,Nasyiah Shop 116,Yogyakarta,DI Yogyakarta,Makanan,Regular,01-03-2022
+SLR0117,Saptono Jaya 117,Makassar,Sulawesi Selatan,Fashion,Power,27/01/2023
+SLR0118,Padmasari Mart 118,Semarang,Jawa Tengah,Makanan,Regular,2024-06-05
+SLR0119,Aryani Mart 119,Bandung,Jawa Barat,Makanan,Power,30/11/2024
+SLR0120,Padmasari Shop 120,Denpasar,Bali,Makanan,Regular,2022-02-16
+SLR0121,Wacana Official 121,Surabaya,Jawa Timur,Elektronik,Official,2022-06-19
+SLR0122,Tarihoran Official 122,Balikpapan,Kalimantan Timur,Elektronik,Power,2023-03-07
+SLR0123,Prasetya Store 123,Surabaya,Jawa Timur,Kecantikan,Official,2021-04-16
+SLR0124,Mandala Official 124,Palembang,Sumatera Selatan,Rumah Tangga,Regular,2022-03-20
+SLR0125,Melani Mart 125,Jayapura,Papua,Elektronik,Official,27/01/2022
+SLR0126,Lailasari Mart 126,Medan,Sumatera Utara,Rumah Tangga,Official,2022-01-28
+SLR0127,Iswahyudi Official 127,bandung ,Jawa Barat,Makanan,Official,2022-03-06
+SLR0128,Hardiansyah Jaya 128,Palembang,Sumatera Selatan,Makanan,Power,2022-10-22
+SLR0129,Kusumo Shop 129,Jogja,DI Yogyakarta,Makanan,Regular,2022-08-14
+SLR0130,Mangunsong Mart 130,Jakarta  Selatan,DKI Jakarta,Kecantikan,Official,2021-04-07
+SLR0131,Utami Official 131,Jayapura,Papua,Makanan,,2024-05-11
+SLR0132,Manullang Mart 132,Balikpapan,Kalimantan Timur,Fashion,Power,16-08-2022
+SLR0133,Zulaika Jaya 133,Balikpapan,Kalimantan Timur,Rumah Tangga,Regular,2022-09-10
+SLR0134,Anggraini Official 134,Surabaya,Jawa Timur,Kecantikan,Official,2021-05-29
+SLR0135,Riyanti Store 135,Medan,Sumatera Utara,Makanan,Regular,2021-05-20
+SLR0136,Haryanto Store 136,Denpasar,Bali,Kecantikan,Official,2021-05-15
+SLR0137,Winarno Jaya 137,Denpasar,Bali,Fashion,Regular,2024/08/10
+SLR0138,Wibowo Official 138,Bandung,Jawa Barat,Kecantikan,Regular,2023-11-30
+SLR0139,Riyanti Official 139,Jakarta Selatan,DKI Jakarta,Elektronik,Regular,2021-08-26
+SLR0140,Hastuti Jaya 140,Jakarta Selatan,DKI Jakarta,Fashion,Power,2022-04-25
+SLR0141,Nuraini Mart 141,Balikpapan,Kalimantan Timur,Rumah Tangga,Official,2023-03-31
+SLR0142,Ramadan Jaya 142,Surabaya,Jawa Timur,Elektronik,Official,2022-03-19
+SLR0143,Puspasari Jaya 143,Jakarta Selatan,DKI Jakarta,Rumah Tangga,Regular,25/03/2021
+SLR0144,Anggriawan Store 144,Semarang,Jawa Tengah,Makanan,Power,2023-04-26
+SLR0145,Zulaika Shop 145,Medan,Sumatera Utara,Elektronik,Regular,2021-02-13
+SLR0146,Latupono Shop 146,Medan,Sumatera Utara,Fashion,Power,2021-04-19
+SLR0147,Zulaika Jaya 147,Jakarta Selatan,DKI Jakarta,Elektronik,,08-04-2023
+SLR0148,Nasyiah Official 148,Bandung,Jawa Barat,Rumah Tangga,Regular,2023-05-24
+SLR0149,Santoso Mart 149,Palembang,Sumatera Selatan,Rumah Tangga,Power,09/01/2023
+SLR0150,Yuniar Shop 150,medan,Sumatera Utara,Kecantikan,Official,2021/10/18
+SLR0049,Nasyiah Jaya 49,Surabaya,Jawa Timur,Rumah Tangga,Power,2024-09-12
+SLR0111,Megantara Shop 111,Bandung,Jawa Barat,Fashion,Regular,2023/03/14
+SLR0023,Napitupulu Store 23,Makassar,Sulawesi Selatan,Makanan,Power,2024-03-15
+SLR0146,Latupono Shop 146,Medan,Sumatera Utara,Fashion,Power,2021-04-19
